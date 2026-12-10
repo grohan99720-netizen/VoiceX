@@ -4,7 +4,7 @@
 
 VoiceX is an offline-first Windows desktop accessibility and productivity application designed to let people interact with their computer using voice, eye movement, and hand gestures.
 
-> **Project status:** Early development / foundation stage. Features listed below are planned unless explicitly marked implemented. This repository does not yet contain a working desktop application.
+> **Project status:** The initial development foundation is running locally: the React/Vite dashboard launches inside the Electron desktop shell, and the Python FastAPI backend health endpoint has been verified. Voice, eye tracking, hand gestures and other automation features are still planned and are not implemented yet. See [Development Status](docs/DEVELOPMENT_STATUS.md) for the verified progress and next steps.
 
 ## Vision
 
@@ -97,7 +97,7 @@ The order may change based on feasibility and hardware testing.
 
 ## Getting started
 
-The project foundation is being prepared. Setup instructions will be added as the desktop shell and backend are implemented.
+The development foundation is in place. Follow the current local setup and verification notes in [Development Status](docs/DEVELOPMENT_STATUS.md). Setup instructions will be expanded as more features are implemented.
 
 ## Contributing and feedback
 
