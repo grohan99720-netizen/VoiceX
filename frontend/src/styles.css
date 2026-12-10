@@ -1,7 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
-
 :root {
-  font-family: "DM Sans", "Segoe UI", sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
   color: #edf0fa;
   background: #0b1020;
   font-synthesis: none;
@@ -17,7 +15,7 @@ button, a { font: inherit; }
 .sidebar { width: 248px; flex-shrink: 0; display: flex; flex-direction: column; padding: 28px 18px 20px; border-right: 1px solid #20263a; background: rgba(11,16,32,.88); }
 .brand { display: flex; align-items: center; gap: 12px; padding: 0 9px 43px; }
 .brand-mark { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 13px; color: #fff; background: linear-gradient(135deg,#8068f5,#4d8df5); box-shadow: 0 7px 24px #6b5be34a; }
-.brand strong { display: block; font: 700 20px "Space Grotesk",sans-serif; letter-spacing: -.6px; }
+.brand strong { display: block; font: 700 20px "Segoe UI", Arial, sans-serif; letter-spacing: -.6px; }
 .brand span { display: block; margin-top: 2px; color: #747d99; font-size: 9px; letter-spacing: 1.5px; font-weight: 700; }
 .workspace-label,.eyebrow { color: #7e88a5; font-size: 10px; letter-spacing: 1.5px; font-weight: 700; }
 .workspace-label { padding: 0 11px 13px; }
