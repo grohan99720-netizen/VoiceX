@@ -46,6 +46,9 @@ async def transcribe_voice(audio: UploadFile = File(...)) -> dict[str, str]:
         "audio/x-wav",
         "audio/mpeg",
         "audio/mp4",
+        "audio/m4a",
+        "audio/x-m4a",
+        "application/x-m4a",
         "audio/ogg",
         "application/octet-stream",
     }
