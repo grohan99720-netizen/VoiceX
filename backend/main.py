@@ -49,7 +49,8 @@ async def transcribe_voice(audio: UploadFile = File(...)) -> dict[str, str]:
         "audio/ogg",
         "application/octet-stream",
     }
-    if audio.content_type not in allowed_types:
+    content_type = (audio.content_type or "").split(";")[0].strip().lower()
+    if content_type not in allowed_types:
         raise HTTPException(status_code=415, detail="Unsupported audio format.")
 
     audio_bytes = await audio.read()
